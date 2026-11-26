@@ -4,10 +4,33 @@
   --color-ink: #16181d;
   --color-muted: #5b6270;
   --color-line: #e3e5ea;
-  --color-paper: #fafaf8;
+  --color-paper: #f6f7fb;
   --color-accent: #1f4fd1;
   --color-accent-soft: #e8eefc;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Homepage and site chrome. Text/background pairs below are chosen to pass WCAG AA contrast. */
+  --color-navy: #0e1f4d;
+  --color-navy-raised: #1d3577;
+  --color-navy-line: #243a73;
+  --color-mist: #c9d4f2;
+  --color-gold: #fbbf24;
+  --color-gold-light: #fcd34d;
+  --color-blue: #2f6bff;
+  --color-blue-soft: #e4ecff;
+  --color-blue-tint: #eef3ff;
+  --color-blue-ink: #1a3a99;
+  --color-amber: #f59e0b;
+  --color-amber-soft: #fdecd3;
+  --color-amber-tint: #fff4e5;
+  --color-amber-ink: #9a4a06;
+  --color-amber-deep: #2a1703;
+  --color-teal: #0b7465;
+  --color-teal-bright: #0f9f8a;
+  --color-teal-soft: #dcf5f0;
+  --color-teal-ink: #0b5c50;
+  --color-teal-mist: #e3fbf6;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 body {
