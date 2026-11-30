@@ -31,12 +31,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </span>
               Company Intelligence Report
             </Link>
-            <nav aria-label="Main" className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <nav aria-label="Main" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
               {NAV.map((n) => (
                 <Link key={n.href} href={n.href} className="text-mist hover:text-white">
                   {n.label}
                 </Link>
               ))}
+              <Link
+                href="/contact"
+                className="inline-flex min-h-10 items-center rounded-lg bg-amber px-4 font-semibold text-amber-deep hover:bg-[#e08e06]"
+              >
+                Contact us
+              </Link>
             </nav>
           </div>
         </header>
@@ -47,13 +53,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               Reports are compiled from public sources by AI and may contain errors. They are not legal or financial advice
               and not a regulated KYC check. Verify important facts before relying on them.
             </p>
-            <nav aria-label="Footer" className="flex flex-wrap gap-5 text-[13px]">
-              {[...NAV, { href: "/terms", label: "Terms" }, { href: "/privacy", label: "Privacy" }].map((n) => (
-                <Link key={n.href} href={n.href} className="text-white hover:underline">
-                  {n.label}
-                </Link>
-              ))}
-            </nav>
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <nav aria-label="Footer" className="flex flex-wrap gap-5 text-[13px]">
+                {[...NAV, { href: "/terms", label: "Terms" }, { href: "/privacy", label: "Privacy" }].map((n) => (
+                  <Link key={n.href} href={n.href} className="text-white hover:underline">
+                    {n.label}
+                  </Link>
+                ))}
+              </nav>
+              <Link
+                href="/contact"
+                className="inline-flex min-h-11 items-center rounded-lg border border-mist px-4 text-sm font-semibold text-white hover:bg-navy-raised"
+              >
+                Contact us
+              </Link>
+            </div>
           </div>
         </footer>
       </body>
